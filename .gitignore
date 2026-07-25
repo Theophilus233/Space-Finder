@@ -1,0 +1,25 @@
+# React Native dependencies
+my-app/node_modules/
+
+# Backend dependencies
+server/node_modules/
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Expo
+my-app/.expo/
+
+# Build folders
+my-app/android/app/build/
+my-app/android/build/
+my-app/ios/build/
